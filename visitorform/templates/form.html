@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Username Form</title>
+</head>
+<body>
+
+<h2>Enter your username</h2>
+
+<form action="{% url 'result' %}" method="get">
+    <label>
+        Username:
+        <input type="text" name="username" required>
+    </label>
+    <br><br>
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>

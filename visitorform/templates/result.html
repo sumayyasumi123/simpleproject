@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h2>Welcome {{ username }},</h2>
+
+<h3>Full form data received:</h3>
+
+<pre>
+{% for key, value in data.items %}
+{{ key }}: {{ value }}
+{% endfor %}
+</pre>
+
+</body>
+</html>
